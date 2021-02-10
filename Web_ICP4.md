@@ -15,7 +15,7 @@ Here, we write our _script code_ in this javascript file.
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP4/Documentation/1b.png)
 
 
-This is the _output_for the Hovering Index File,
+This is the _output_ for the Hovering Index File,
 
 
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP4/Documentation/1c.png)
