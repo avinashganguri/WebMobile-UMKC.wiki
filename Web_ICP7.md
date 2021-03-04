@@ -55,6 +55,20 @@ This is the home page for our MEAN Stack,
 
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/5.png)
 
+Page for creating a new book,
+
+![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/6.png)
+
+
+when a book is selected, we can view the book details,
+
+![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/7.png)
+
+
+Editing the book details, here the description of the book is updated 
+
+![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/8.png)
+
 
 
 
