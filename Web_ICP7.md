@@ -75,3 +75,20 @@ The updated details can be seen here, observe the description has changed
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/9.png)
 
 
+Deleting a book can be seen here,
+
+![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/10.png)
+
+Upon deletion, we can see the book data is deleted,
+
+![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/5.png)
+
+
+MongoDB for the Application,
+
+![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/11.png)
+
+
+
+***
+
