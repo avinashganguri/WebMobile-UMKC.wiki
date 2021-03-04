@@ -70,5 +70,8 @@ Editing the book details, here the description of the book is updated
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/8.png)
 
 
+The updated details can be seen here, observe the description has changed
+
+![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Web/ICP7/Documentation/9.png)
 
 
