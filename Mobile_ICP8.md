@@ -62,5 +62,5 @@ After successful login, the user gets redirected to the welcome page,
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Mobile/ICP8/Documentation/4.png)
 
 
-Here, you can see the profile picture and Full name of the user, with a logout button to logout.
+Here, you can see the profile picture and full name of the user, with a logout button to logout.
 
