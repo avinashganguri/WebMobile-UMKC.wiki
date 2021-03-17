@@ -27,7 +27,7 @@
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Mobile/ICP8/Documentation/b.png)
 
 
-Here, the user credentials can be seen, username: avinash and password: avi as manually hardcoded.
+Here, the user credentials can be seen, **username: avinash and password: avi** as manually hardcoded.
 
 Other than the details, if the user tries to login, he gets an error message regarding incorrect details.
 
