@@ -65,6 +65,9 @@ And he/she is redirected to the email services to place the order estimates.
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Mobile/ICP9/Documentation/7.png)
 
 
+And the user is redirected to the type of mail service he/she selects.
+
+
 ![](https://github.com/avinashganguri/WebMobile-UMKC/blob/main/Mobile/ICP9/Documentation/8.png)
 
 
