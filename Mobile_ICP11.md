@@ -15,7 +15,7 @@ To access different hardware components, we have to include their permissions in
 
 ## Tasks:
 
-**1) To use Google Maps: **
+**1) To use Google Maps:**
 
 1. Modify the LocationActivity.class to display the user's current location with a marker on the map
 1. Hint: Use Location service and Geocoder classes to complete the task 
