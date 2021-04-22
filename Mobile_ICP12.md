@@ -16,3 +16,22 @@ Welcome to the Mobile ICP 12 Wiki!
 
 •Updating employee details
 
+
+## Approach:
+
+This is the method that is used for deleting the employer details
+
+`
+
+
+This is the method for updating employee details
+
+`
+
+
+Enter the details and saving it to the SQLite Database,
+
+
+`
+
+
